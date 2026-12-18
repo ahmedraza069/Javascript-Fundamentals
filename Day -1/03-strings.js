@@ -62,6 +62,16 @@ console.log
 (`Line 1
 Line 2`);
 
+// ---------- বিশেষ চিহ্ন (escape) ----------
+console.log("Line1\nLine2");
+console.log("Tab\there");
+console.log("She said \"hi\"");
+console.log('It\'s fine');
+console.log("C:\\folder");
+
+
+
+
 
 
 
